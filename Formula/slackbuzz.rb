@@ -5,21 +5,21 @@
 class Slackbuzz < Formula
   desc "CLI tool for Slack messaging, channel management, and search"
   homepage "https://github.com/triptechtravel/slackbuzz-cli"
-  version "0.12.1"
+  version "0.13.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/triptechtravel/slackbuzz-cli/releases/download/v0.12.1/slackbuzz_darwin_amd64.tar.gz"
-      sha256 "791e57131bb262ef6d7b644b2fae5dfef4789de155d714165fc9a9ed165be98e"
+      url "https://github.com/triptechtravel/slackbuzz-cli/releases/download/v0.13.0/slackbuzz_darwin_amd64.tar.gz"
+      sha256 "12e6d4dbfb5244bc566d6b5cbda270f8a03a006d978b0ea2c2367039970166ea"
 
       define_method(:install) do
         bin.install "slackbuzz"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/triptechtravel/slackbuzz-cli/releases/download/v0.12.1/slackbuzz_darwin_arm64.tar.gz"
-      sha256 "a1d0c712b8ddbb1c5c81d8139ca1bcfd9bc484b94320f06b16d10daeaa42346d"
+      url "https://github.com/triptechtravel/slackbuzz-cli/releases/download/v0.13.0/slackbuzz_darwin_arm64.tar.gz"
+      sha256 "8e927a913fc6fef432dcd6c30fee686f34c6c2dab3eda8c709985e619c3ca44b"
 
       define_method(:install) do
         bin.install "slackbuzz"
@@ -29,15 +29,15 @@ class Slackbuzz < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/triptechtravel/slackbuzz-cli/releases/download/v0.12.1/slackbuzz_linux_amd64.tar.gz"
-      sha256 "dd6e399b700df173f34b7c8c6b38f3fdac1a758f896e1713ca9ef5f3940fd809"
+      url "https://github.com/triptechtravel/slackbuzz-cli/releases/download/v0.13.0/slackbuzz_linux_amd64.tar.gz"
+      sha256 "2d1cda77ec4eb09141b84ffbb57640ddbf9a565a47c9310fb082da9ce72ec4b1"
       define_method(:install) do
         bin.install "slackbuzz"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/triptechtravel/slackbuzz-cli/releases/download/v0.12.1/slackbuzz_linux_arm64.tar.gz"
-      sha256 "da27ef2e46f646f337b34c52da0b7a29ea202bc56a4cf27b346bb69fc4527166"
+      url "https://github.com/triptechtravel/slackbuzz-cli/releases/download/v0.13.0/slackbuzz_linux_arm64.tar.gz"
+      sha256 "e3246416192e302863efda6d1677bfc183aa241787b7baff798aee304bb3494f"
       define_method(:install) do
         bin.install "slackbuzz"
       end
