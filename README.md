@@ -5,7 +5,7 @@ Homebrew formulae for TripTech tools.
 ## Install
 
 ```bash
-brew tap triptechtravel/tap
+brew tap isaacrowntree/tap
 brew install clickup
 ```
 
