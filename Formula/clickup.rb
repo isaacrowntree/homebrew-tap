@@ -5,21 +5,21 @@
 class Clickup < Formula
   desc "CLI tool for ClickUp task management with GitHub integration"
   homepage "https://github.com/isaacrowntree/clickup-cli"
-  version "0.39.0"
+  version "0.40.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/isaacrowntree/clickup-cli/releases/download/v0.39.0/clickup_darwin_amd64.tar.gz"
-      sha256 "978fe0a3c6a509f99fa994dc9f3e12da1ea663c30f68ddc590680a01898b61ee"
+      url "https://github.com/isaacrowntree/clickup-cli/releases/download/v0.40.0/clickup_darwin_amd64.tar.gz"
+      sha256 "99219cc1acc845e8d773bfe1fadbd1222dcaf267a891f28a3b3333cfcdc762ae"
 
       define_method(:install) do
         bin.install "clickup"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/isaacrowntree/clickup-cli/releases/download/v0.39.0/clickup_darwin_arm64.tar.gz"
-      sha256 "c212d3422836ae53c592321aa4d43984067cb5f9823ebe639d762b9be7f7cfd2"
+      url "https://github.com/isaacrowntree/clickup-cli/releases/download/v0.40.0/clickup_darwin_arm64.tar.gz"
+      sha256 "2f5fcebe0e87070a234dcbb86f04cb4b9fd5f6700aead34b82ad73630467668d"
 
       define_method(:install) do
         bin.install "clickup"
@@ -29,15 +29,15 @@ class Clickup < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/isaacrowntree/clickup-cli/releases/download/v0.39.0/clickup_linux_amd64.tar.gz"
-      sha256 "44349afad0a0e92d15b2a21b6bf01e7a71a15032844692463a2ffe4acc557fa3"
+      url "https://github.com/isaacrowntree/clickup-cli/releases/download/v0.40.0/clickup_linux_amd64.tar.gz"
+      sha256 "a25db6a256ce23e3d9a826fe5ef5cc580fcae6ca8f72b188b7913a5117aa8807"
       define_method(:install) do
         bin.install "clickup"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/isaacrowntree/clickup-cli/releases/download/v0.39.0/clickup_linux_arm64.tar.gz"
-      sha256 "77b10465cae32e3399c2ed8b111ffc842b744c93731c2a55e8477c4cbdd799e9"
+      url "https://github.com/isaacrowntree/clickup-cli/releases/download/v0.40.0/clickup_linux_arm64.tar.gz"
+      sha256 "070cf5b5713fe2531c15318bd98b100f6147d65a80b392e8867cda63e6888f3f"
       define_method(:install) do
         bin.install "clickup"
       end
